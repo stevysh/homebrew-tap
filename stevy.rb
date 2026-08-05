@@ -5,21 +5,21 @@
 class Stevy < Formula
   desc "Self-hosted job queue service"
   homepage "https://github.com/stevysh/stevy"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/stevysh/stevy/releases/download/v0.1.0/stevy_0.1.0_darwin_amd64.tar.gz"
-      sha256 "b0ebefd6772354fd83450212d2ef57e8b3f30352d436aa5008d7b74146a5dc5e"
+      url "https://github.com/stevysh/stevy/releases/download/v0.1.1/stevy_0.1.1_darwin_amd64.tar.gz"
+      sha256 "d8c8c5d277e5330bd760a8c97a7839910e029e7691bdabc81041e8056ac92302"
 
       define_method(:install) do
         bin.install "stevy"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/stevysh/stevy/releases/download/v0.1.0/stevy_0.1.0_darwin_arm64.tar.gz"
-      sha256 "8c6fa54a2dbb67d4abbe90011559da3314dd7655b598de230635b1577cebe0ba"
+      url "https://github.com/stevysh/stevy/releases/download/v0.1.1/stevy_0.1.1_darwin_arm64.tar.gz"
+      sha256 "fb25b64b961361ef4265b741b6b3d72c995be9496b5885b4327759f77276b057"
 
       define_method(:install) do
         bin.install "stevy"
@@ -29,15 +29,15 @@ class Stevy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stevysh/stevy/releases/download/v0.1.0/stevy_0.1.0_linux_amd64.tar.gz"
-      sha256 "383d29411964c2e04889ff6b09a7f97005a102cb5b7c146f33a42651ae2f7427"
+      url "https://github.com/stevysh/stevy/releases/download/v0.1.1/stevy_0.1.1_linux_amd64.tar.gz"
+      sha256 "a0350f63190e15fa53dfa7177492a7a87feeb39e4d073c531a107fc0a65b7704"
       define_method(:install) do
         bin.install "stevy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stevysh/stevy/releases/download/v0.1.0/stevy_0.1.0_linux_arm64.tar.gz"
-      sha256 "6f7cc885b1f7e48a3882984adf9446c344110a20e2799fd784dde2a67773bc66"
+      url "https://github.com/stevysh/stevy/releases/download/v0.1.1/stevy_0.1.1_linux_arm64.tar.gz"
+      sha256 "dc7cb9d8c502a903b174b90d292b2b0187bdd0f5df37f74b986f5acfeb7973dd"
       define_method(:install) do
         bin.install "stevy"
       end
